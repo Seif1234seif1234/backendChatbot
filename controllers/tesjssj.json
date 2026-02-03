@@ -1,0 +1,16 @@
+[
+    {
+        "_id": "id....",
+        "nom": "nom",
+        "username": "username",
+        "passowrd":"password",
+        "chats":{
+            "chat_1": [
+                    {"text":"quest/answ", "role":"bot/user"}
+                ], 
+            "chat_2":[
+                    {"text":"quest/answ", "role":"bot/user"}
+                ]
+        }
+    }
+]
